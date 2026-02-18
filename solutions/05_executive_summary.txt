@@ -1,0 +1,71 @@
+============================================================
+PUSHNAMI WEEKLY EXECUTIVE SUMMARY
+Week of 2024-06-10 to 2024-06-16
+Generated: 2026-02-18 07:50
+============================================================
+
+--- KEY METRICS DASHBOARD ---
+
+Metric                                This Week      Last Week   WoW Change
+------------------------------------------------------------------------
+Notifications Sent                       30,257         53,776       -43.7%
+Delivery Rate                             91.9%          92.2%        -0.3%
+Click-Through Rate                         4.5%           4.7%        -3.8%
+Conversion Rate                            0.6%           0.6%        -1.8%
+Total Revenue                       $161,646.30    $286,673.85       -43.6%
+Avg Rev / Conversion                  $1,029.59      $1,020.19        +0.9%
+New Subscribers                           1,823          1,870        -2.5%
+Net Subscriber Growth                     1,648          1,691        -2.5%
+Active Subscribers                       60,666                            
+
+--- TOP 5 PARTNERS BY REVENUE ---
+
+#   Partner                        Tier                Revenue
+-----------------------------------------------------------
+1   TopNow                         enterprise       $43,065.30
+2   PeakLink                       enterprise       $31,273.21
+3   ShopNow                        enterprise       $20,627.57
+4   BuzzWorld                      professional     $20,355.72
+5   EdgePulse                      enterprise       $16,824.30
+
+--- BOTTOM 5 PARTNERS BY DELIVERY RATE ---
+
+#   Partner                        Tier            Del. Rate     Sent
+-----------------------------------------------------------------
+1   PeakToday                      professional        91.5%    3,881
+2   ShopNow                        enterprise          91.7%    3,775
+3   PeakLink                       enterprise          91.7%    3,729
+4   BuzzWorld                      professional        91.9%    3,757
+5   TopNow                         enterprise          92.0%    7,580
+
+--- TOP 3 CAMPAIGNS BY ROI ---
+
+Campaign ID                              Type                 Budget      Revenue      ROI
+--------------------------------------------------------------------------------------
+93d87649-76c7-4a0d-a93d-9ad73b544d56     daily_digest        $867.18   $24,031.59    2671%
+0b111c67-8df2-4327-9172-2cb55e51028b     onboarding        $1,236.97   $20,355.72    1546%
+27226418-306e-4345-ba1d-eb401caa49f4     transactional     $1,258.39   $19,033.71    1412%
+
+--- TOP 3 CAMPAIGN TYPES BY CTR ---
+
+Type                       Sent      CTR
+--------------------------------------
+daily_digest              3,705     4.7%
+transactional             3,875     4.6%
+re_engagement             3,729     4.6%
+
+--- TRENDS & OBSERVATIONS ---
+
+  * Notifications Sent decreased 43.7% week-over-week
+  * Delivered decreased 43.9% week-over-week
+  * Clicked decreased 46.0% week-over-week
+  * Converted decreased 44.1% week-over-week
+  * Total Revenue decreased 43.6% week-over-week
+
+  Revenue Concentration: Top 3 partners = 60.0% of revenue, Top 5 = 83.5%
+
+--- ACTIONABLE INSIGHT ---
+
+  Revenue concentration risk: Top 3 partners (TopNow, PeakLink, ShopNow) account for 60.0% of weekly revenue. Recommend accelerating onboarding of mid-tier partners and diversifying the revenue base to reduce dependency on a small number of accounts.
+
+============================================================

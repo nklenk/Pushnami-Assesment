@@ -1,0 +1,4 @@
+*.db
+output/
+.DS_Store
+.idea/

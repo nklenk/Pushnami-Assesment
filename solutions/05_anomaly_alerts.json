@@ -1,0 +1,3855 @@
+{
+  "run_timestamp": "2026-02-18T05:08:07.975362",
+  "config": {
+    "lookback_days": 14,
+    "threshold": 2.5,
+    "database": "/Users/neilklenk/Documents/Development/techAssessments/pushnami/solutions/pushnami_warehouse.db"
+  },
+  "summary": {
+    "total_alerts": 192,
+    "critical": 80,
+    "warning": 112
+  },
+  "alerts": [
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.940086",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-02-12",
+        "current_value": 94.508,
+        "baseline_mean": 91.8934,
+        "z_score": 5.05,
+        "pct_change": 2.8,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-02-12\n*Current:* 94.5080  |  *Baseline:* 91.8934  (+2.8%)\n*Z-Score:* 5.05 (critical)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.967245",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "transactional",
+        "date": "2023-02-12",
+        "current_value": 3.3898,
+        "baseline_mean": 4.6011,
+        "z_score": -6.25,
+        "pct_change": -26.3,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":red_circle: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* transactional\n*Date:* 2023-02-12\n*Current:* 3.3898  |  *Baseline:* 4.6011  (-26.3%)\n*Z-Score:* -6.25 (critical)\n*Context:* CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.970960",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-05-16",
+        "current_value": 8.9203,
+        "baseline_mean": 4.9734,
+        "z_score": 4.8,
+        "pct_change": 79.4,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0023 (CoreZone) with RPN=8.9203.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-05-16\n*Current:* 8.9203  |  *Baseline:* 4.9734  (+79.4%)\n*Z-Score:* 4.80 (critical)\n*Context:* Largest contributor: PS-0023 (CoreZone) with RPN=8.9203."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.971151",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-06-14",
+        "current_value": 10.5234,
+        "baseline_mean": 4.4578,
+        "z_score": 6.01,
+        "pct_change": 136.1,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0041 (EdgePulse) with RPN=10.5234.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-06-14\n*Current:* 10.5234  |  *Baseline:* 4.4578  (+136.1%)\n*Z-Score:* 6.01 (critical)\n*Context:* Largest contributor: PS-0041 (EdgePulse) with RPN=10.5234."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.940130",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-06-24",
+        "current_value": 93.0783,
+        "baseline_mean": 91.9221,
+        "z_score": 3.9,
+        "pct_change": 1.3,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-06-24\n*Current:* 93.0783  |  *Baseline:* 91.9221  (+1.3%)\n*Z-Score:* 3.90 (critical)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.966672",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "re_engagement",
+        "date": "2023-06-24",
+        "current_value": 3.3268,
+        "baseline_mean": 4.3534,
+        "z_score": -4.21,
+        "pct_change": -23.6,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "CTR anomaly for 're_engagement' campaigns \u2014 review creative or targeting changes.",
+      "text": ":red_circle: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* re_engagement\n*Date:* 2023-06-24\n*Current:* 3.3268  |  *Baseline:* 4.3534  (-23.6%)\n*Z-Score:* -4.21 (critical)\n*Context:* CTR anomaly for 're_engagement' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.971322",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-06-24",
+        "current_value": 24.2303,
+        "baseline_mean": 5.096,
+        "z_score": 10.2,
+        "pct_change": 375.5,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0040 (BestPulse) with RPN=24.2303.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-06-24\n*Current:* 24.2303  |  *Baseline:* 5.0960  (+375.5%)\n*Z-Score:* 10.20 (critical)\n*Context:* Largest contributor: PS-0040 (BestPulse) with RPN=24.2303."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.971497",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-07-22",
+        "current_value": 11.6549,
+        "baseline_mean": 5.1578,
+        "z_score": 3.84,
+        "pct_change": 126.0,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0024 (BestNow) with RPN=11.6549.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-07-22\n*Current:* 11.6549  |  *Baseline:* 5.1578  (+126.0%)\n*Z-Score:* 3.84 (critical)\n*Context:* Largest contributor: PS-0024 (BestNow) with RPN=11.6549."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.971668",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-09-04",
+        "current_value": 13.6747,
+        "baseline_mean": 5.0537,
+        "z_score": 6.53,
+        "pct_change": 170.6,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0049 (NewsWorld) with RPN=13.6747.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-09-04\n*Current:* 13.6747  |  *Baseline:* 5.0537  (+170.6%)\n*Z-Score:* 6.53 (critical)\n*Context:* Largest contributor: PS-0049 (NewsWorld) with RPN=13.6747."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.971855",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-11-05",
+        "current_value": 8.2002,
+        "baseline_mean": 5.2652,
+        "z_score": 7.46,
+        "pct_change": 55.7,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0029 (FreshZone) with RPN=8.2002.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-11-05\n*Current:* 8.2002  |  *Baseline:* 5.2652  (+55.7%)\n*Z-Score:* 7.46 (critical)\n*Context:* Largest contributor: PS-0029 (FreshZone) with RPN=8.2002."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.941866",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0002 (TechWire)",
+        "date": "2023-11-10",
+        "current_value": 91.2783,
+        "baseline_mean": 92.1881,
+        "z_score": -4.33,
+        "pct_change": -1.0,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: starter. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0002 (TechWire)\n*Date:* 2023-11-10\n*Current:* 91.2783  |  *Baseline:* 92.1881  (-1.0%)\n*Z-Score:* -4.33 (critical)\n*Context:* Partner tier: starter. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.940151",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-11-17",
+        "current_value": 100.0,
+        "baseline_mean": 91.9954,
+        "z_score": 19.14,
+        "pct_change": 8.7,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-11-17\n*Current:* 100.0000  |  *Baseline:* 91.9954  (+8.7%)\n*Z-Score:* 19.14 (critical)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.957668",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0037 (ShopToday)",
+        "date": "2023-11-17",
+        "current_value": 100.0,
+        "baseline_mean": 91.7022,
+        "z_score": 47.62,
+        "pct_change": 9.0,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0037 (ShopToday)\n*Date:* 2023-11-17\n*Current:* 100.0000  |  *Baseline:* 91.7022  (+9.0%)\n*Z-Score:* 47.62 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.965504",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "onboarding",
+        "date": "2023-11-17",
+        "current_value": 0.0,
+        "baseline_mean": 4.6055,
+        "z_score": -14.87,
+        "pct_change": -100.0,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "CTR anomaly for 'onboarding' campaigns \u2014 review creative or targeting changes.",
+      "text": ":red_circle: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* onboarding\n*Date:* 2023-11-17\n*Current:* 0.0000  |  *Baseline:* 4.6055  (-100.0%)\n*Z-Score:* -14.87 (critical)\n*Context:* CTR anomaly for 'onboarding' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.972384",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-11-17",
+        "current_value": 7043.1,
+        "baseline_mean": 4.9695,
+        "z_score": 4704.79,
+        "pct_change": 141626.5,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0037 (ShopToday) with RPN=7043.1000.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-11-17\n*Current:* 7043.1000  |  *Baseline:* 4.9695  (+141626.5%)\n*Z-Score:* 4704.79 (critical)\n*Context:* Largest contributor: PS-0037 (ShopToday) with RPN=7043.1000."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.972588",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-12-13",
+        "current_value": 12.1134,
+        "baseline_mean": 4.7978,
+        "z_score": 4.83,
+        "pct_change": 152.5,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0023 (CoreZone) with RPN=12.1134.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-12-13\n*Current:* 12.1134  |  *Baseline:* 4.7978  (+152.5%)\n*Z-Score:* 4.83 (critical)\n*Context:* Largest contributor: PS-0023 (CoreZone) with RPN=12.1134."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.972749",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-01-03",
+        "current_value": 28.2405,
+        "baseline_mean": 5.583,
+        "z_score": 10.39,
+        "pct_change": 405.8,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Largest contributor: PS-0014 (DailyPost) with RPN=28.2405.",
+      "text": ":red_circle: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2024-01-03\n*Current:* 28.2405  |  *Baseline:* 5.5830  (+405.8%)\n*Z-Score:* 10.39 (critical)\n*Context:* Largest contributor: PS-0014 (DailyPost) with RPN=28.2405."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.975164",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-01-17",
+        "current_value": 267.0,
+        "baseline_mean": 219.5714,
+        "z_score": 7.67,
+        "pct_change": 21.6,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":red_circle: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2024-01-17\n*Current:* 267.0000  |  *Baseline:* 219.5714  (+21.6%)\n*Z-Score:* 7.67 (critical)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.941330",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0001 (NewsWire)",
+        "date": "2024-02-01",
+        "current_value": 96.0938,
+        "baseline_mean": 91.9656,
+        "z_score": 13.3,
+        "pct_change": 4.5,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0001 (NewsWire)\n*Date:* 2024-02-01\n*Current:* 96.0938  |  *Baseline:* 91.9656  (+4.5%)\n*Z-Score:* 13.30 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.941882",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0002 (TechWire)",
+        "date": "2024-02-01",
+        "current_value": 88.6667,
+        "baseline_mean": 92.1424,
+        "z_score": -8.55,
+        "pct_change": -3.8,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: starter. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0002 (TechWire)\n*Date:* 2024-02-01\n*Current:* 88.6667  |  *Baseline:* 92.1424  (-3.8%)\n*Z-Score:* -8.55 (critical)\n*Context:* Partner tier: starter. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.942958",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0004 (FinanceZone)",
+        "date": "2024-02-01",
+        "current_value": 93.75,
+        "baseline_mean": 91.9122,
+        "z_score": 5.93,
+        "pct_change": 2.0,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0004 (FinanceZone)\n*Date:* 2024-02-01\n*Current:* 93.7500  |  *Baseline:* 91.9122  (+2.0%)\n*Z-Score:* 5.93 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.944801",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0008 (FinanceFeed)",
+        "date": "2024-02-01",
+        "current_value": 93.7008,
+        "baseline_mean": 91.9439,
+        "z_score": 6.81,
+        "pct_change": 1.9,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0008 (FinanceFeed)\n*Date:* 2024-02-01\n*Current:* 93.7008  |  *Baseline:* 91.9439  (+1.9%)\n*Z-Score:* 6.81 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.945761",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0010 (TravelFlash)",
+        "date": "2024-02-01",
+        "current_value": 88.7931,
+        "baseline_mean": 92.0791,
+        "z_score": -7.42,
+        "pct_change": -3.6,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0010 (TravelFlash)\n*Date:* 2024-02-01\n*Current:* 88.7931  |  *Baseline:* 92.0791  (-3.6%)\n*Z-Score:* -7.42 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.947033",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0013 (BestFlash)",
+        "date": "2024-02-01",
+        "current_value": 94.7368,
+        "baseline_mean": 91.9757,
+        "z_score": 10.48,
+        "pct_change": 3.0,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0013 (BestFlash)\n*Date:* 2024-02-01\n*Current:* 94.7368  |  *Baseline:* 91.9757  (+3.0%)\n*Z-Score:* 10.48 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.948360",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0016 (PrimeFlash)",
+        "date": "2024-02-01",
+        "current_value": 94.3503,
+        "baseline_mean": 91.926,
+        "z_score": 3.8,
+        "pct_change": 2.6,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0016 (PrimeFlash)\n*Date:* 2024-02-01\n*Current:* 94.3503  |  *Baseline:* 91.9260  (+2.6%)\n*Z-Score:* 3.80 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.948805",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0017 (DailyFlash)",
+        "date": "2024-02-01",
+        "current_value": 93.4066,
+        "baseline_mean": 92.2613,
+        "z_score": 8.67,
+        "pct_change": 1.2,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0017 (DailyFlash)\n*Date:* 2024-02-01\n*Current:* 93.4066  |  *Baseline:* 92.2613  (+1.2%)\n*Z-Score:* 8.67 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.949264",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0018 (EdgeHub)",
+        "date": "2024-02-01",
+        "current_value": 84.6154,
+        "baseline_mean": 92.1409,
+        "z_score": -21.24,
+        "pct_change": -8.2,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0018 (EdgeHub)\n*Date:* 2024-02-01\n*Current:* 84.6154  |  *Baseline:* 92.1409  (-8.2%)\n*Z-Score:* -21.24 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.950149",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0020 (BuzzWorld)",
+        "date": "2024-02-01",
+        "current_value": 97.0803,
+        "baseline_mean": 92.1431,
+        "z_score": 16.11,
+        "pct_change": 5.4,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0020 (BuzzWorld)\n*Date:* 2024-02-01\n*Current:* 97.0803  |  *Baseline:* 92.1431  (+5.4%)\n*Z-Score:* 16.11 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.951504",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0023 (CoreZone)",
+        "date": "2024-02-01",
+        "current_value": 88.4146,
+        "baseline_mean": 92.316,
+        "z_score": -3.86,
+        "pct_change": -4.2,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0023 (CoreZone)\n*Date:* 2024-02-01\n*Current:* 88.4146  |  *Baseline:* 92.3160  (-4.2%)\n*Z-Score:* -3.86 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.952746",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0026 (HealthBase)",
+        "date": "2024-02-01",
+        "current_value": 93.401,
+        "baseline_mean": 92.037,
+        "z_score": 4.19,
+        "pct_change": 1.5,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0026 (HealthBase)\n*Date:* 2024-02-01\n*Current:* 93.4010  |  *Baseline:* 92.0370  (+1.5%)\n*Z-Score:* 4.19 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.954452",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0030 (StreamWire)",
+        "date": "2024-02-01",
+        "current_value": 96.3415,
+        "baseline_mean": 92.2603,
+        "z_score": 7.78,
+        "pct_change": 4.4,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0030 (StreamWire)\n*Date:* 2024-02-01\n*Current:* 96.3415  |  *Baseline:* 92.2603  (+4.4%)\n*Z-Score:* 7.78 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.955393",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0032 (HealthFlash)",
+        "date": "2024-02-01",
+        "current_value": 95.4887,
+        "baseline_mean": 92.0288,
+        "z_score": 8.08,
+        "pct_change": 3.8,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0032 (HealthFlash)\n*Date:* 2024-02-01\n*Current:* 95.4887  |  *Baseline:* 92.0288  (+3.8%)\n*Z-Score:* 8.08 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.957242",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0036 (PeakLink)",
+        "date": "2024-02-01",
+        "current_value": 88.6228,
+        "baseline_mean": 91.8259,
+        "z_score": -6.37,
+        "pct_change": -3.5,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0036 (PeakLink)\n*Date:* 2024-02-01\n*Current:* 88.6228  |  *Baseline:* 91.8259  (-3.5%)\n*Z-Score:* -6.37 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.959891",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0042 (QuickCentral)",
+        "date": "2024-02-01",
+        "current_value": 90.4306,
+        "baseline_mean": 92.1031,
+        "z_score": -4.3,
+        "pct_change": -1.8,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0042 (QuickCentral)\n*Date:* 2024-02-01\n*Current:* 90.4306  |  *Baseline:* 92.1031  (-1.8%)\n*Z-Score:* -4.30 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.960312",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0043 (HealthBase)",
+        "date": "2024-02-01",
+        "current_value": 89.9281,
+        "baseline_mean": 91.8751,
+        "z_score": -4.06,
+        "pct_change": -2.1,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0043 (HealthBase)\n*Date:* 2024-02-01\n*Current:* 89.9281  |  *Baseline:* 91.8751  (-2.1%)\n*Z-Score:* -4.06 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.962613",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0048 (TechHub)",
+        "date": "2024-02-01",
+        "current_value": 89.823,
+        "baseline_mean": 92.0151,
+        "z_score": -4.1,
+        "pct_change": -2.4,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0048 (TechHub)\n*Date:* 2024-02-01\n*Current:* 89.8230  |  *Baseline:* 92.0151  (-2.4%)\n*Z-Score:* -4.10 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.963031",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0049 (NewsWorld)",
+        "date": "2024-02-01",
+        "current_value": 89.6296,
+        "baseline_mean": 92.0352,
+        "z_score": -4.86,
+        "pct_change": -2.6,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: starter. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0049 (NewsWorld)\n*Date:* 2024-02-01\n*Current:* 89.6296  |  *Baseline:* 92.0352  (-2.6%)\n*Z-Score:* -4.86 (critical)\n*Context:* Partner tier: starter. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.943883",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0006 (QuickFlash)",
+        "date": "2024-02-02",
+        "current_value": 85.119,
+        "baseline_mean": 91.9858,
+        "z_score": -17.18,
+        "pct_change": -7.5,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0006 (QuickFlash)\n*Date:* 2024-02-02\n*Current:* 85.1190  |  *Baseline:* 91.9858  (-7.5%)\n*Z-Score:* -17.18 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.944347",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0007 (NewsWorld)",
+        "date": "2024-02-02",
+        "current_value": 94.9153,
+        "baseline_mean": 91.8269,
+        "z_score": 5.2,
+        "pct_change": 3.4,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0007 (NewsWorld)\n*Date:* 2024-02-02\n*Current:* 94.9153  |  *Baseline:* 91.8269  (+3.4%)\n*Z-Score:* 5.20 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.944815",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0008 (FinanceFeed)",
+        "date": "2024-02-02",
+        "current_value": 89.4309,
+        "baseline_mean": 92.1635,
+        "z_score": -4.11,
+        "pct_change": -3.0,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0008 (FinanceFeed)\n*Date:* 2024-02-02\n*Current:* 89.4309  |  *Baseline:* 92.1635  (-3.0%)\n*Z-Score:* -4.11 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.945287",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0009 (CoreCentral)",
+        "date": "2024-02-02",
+        "current_value": 93.9024,
+        "baseline_mean": 91.9566,
+        "z_score": 3.86,
+        "pct_change": 2.1,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0009 (CoreCentral)\n*Date:* 2024-02-02\n*Current:* 93.9024  |  *Baseline:* 91.9566  (+2.1%)\n*Z-Score:* 3.86 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.946184",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0011 (HealthFeed)",
+        "date": "2024-02-02",
+        "current_value": 96.2264,
+        "baseline_mean": 91.8364,
+        "z_score": 13.0,
+        "pct_change": 4.8,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0011 (HealthFeed)\n*Date:* 2024-02-02\n*Current:* 96.2264  |  *Baseline:* 91.8364  (+4.8%)\n*Z-Score:* 13.00 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.946604",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0012 (QuickCentral)",
+        "date": "2024-02-02",
+        "current_value": 93.9655,
+        "baseline_mean": 92.3049,
+        "z_score": 5.03,
+        "pct_change": 1.8,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0012 (QuickCentral)\n*Date:* 2024-02-02\n*Current:* 93.9655  |  *Baseline:* 92.3049  (+1.8%)\n*Z-Score:* 5.03 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.947461",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0014 (DailyPost)",
+        "date": "2024-02-02",
+        "current_value": 89.5522,
+        "baseline_mean": 91.656,
+        "z_score": -6.55,
+        "pct_change": -2.3,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0014 (DailyPost)\n*Date:* 2024-02-02\n*Current:* 89.5522  |  *Baseline:* 91.6560  (-2.3%)\n*Z-Score:* -6.55 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.949696",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0019 (CoreZone)",
+        "date": "2024-02-02",
+        "current_value": 87.4074,
+        "baseline_mean": 92.0529,
+        "z_score": -7.01,
+        "pct_change": -5.0,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0019 (CoreZone)\n*Date:* 2024-02-02\n*Current:* 87.4074  |  *Baseline:* 92.0529  (-5.0%)\n*Z-Score:* -7.01 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.950164",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0020 (BuzzWorld)",
+        "date": "2024-02-02",
+        "current_value": 84.472,
+        "baseline_mean": 92.5229,
+        "z_score": -5.75,
+        "pct_change": -8.7,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0020 (BuzzWorld)\n*Date:* 2024-02-02\n*Current:* 84.4720  |  *Baseline:* 92.5229  (-8.7%)\n*Z-Score:* -5.75 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.950604",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0021 (StreamWire)",
+        "date": "2024-02-02",
+        "current_value": 90.2857,
+        "baseline_mean": 91.9348,
+        "z_score": -4.56,
+        "pct_change": -1.8,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: starter. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0021 (StreamWire)\n*Date:* 2024-02-02\n*Current:* 90.2857  |  *Baseline:* 91.9348  (-1.8%)\n*Z-Score:* -4.56 (critical)\n*Context:* Partner tier: starter. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.951047",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0022 (HealthHub)",
+        "date": "2024-02-02",
+        "current_value": 86.4286,
+        "baseline_mean": 92.0829,
+        "z_score": -12.98,
+        "pct_change": -6.1,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0022 (HealthHub)\n*Date:* 2024-02-02\n*Current:* 86.4286  |  *Baseline:* 92.0829  (-6.1%)\n*Z-Score:* -12.98 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.951916",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0024 (BestNow)",
+        "date": "2024-02-02",
+        "current_value": 88.3117,
+        "baseline_mean": 92.2312,
+        "z_score": -9.68,
+        "pct_change": -4.2,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0024 (BestNow)\n*Date:* 2024-02-02\n*Current:* 88.3117  |  *Baseline:* 92.2312  (-4.2%)\n*Z-Score:* -9.68 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.952759",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0026 (HealthBase)",
+        "date": "2024-02-02",
+        "current_value": 87.0968,
+        "baseline_mean": 92.161,
+        "z_score": -9.85,
+        "pct_change": -5.5,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0026 (HealthBase)\n*Date:* 2024-02-02\n*Current:* 87.0968  |  *Baseline:* 92.1610  (-5.5%)\n*Z-Score:* -9.85 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.954900",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0031 (SportsBase)",
+        "date": "2024-02-02",
+        "current_value": 95.2941,
+        "baseline_mean": 92.5332,
+        "z_score": 4.0,
+        "pct_change": 3.0,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0031 (SportsBase)\n*Date:* 2024-02-02\n*Current:* 95.2941  |  *Baseline:* 92.5332  (+3.0%)\n*Z-Score:* 4.00 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.956366",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0034 (DailyWatch)",
+        "date": "2024-02-02",
+        "current_value": 86.9231,
+        "baseline_mean": 92.076,
+        "z_score": -13.49,
+        "pct_change": -5.6,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0034 (DailyWatch)\n*Date:* 2024-02-02\n*Current:* 86.9231  |  *Baseline:* 92.0760  (-5.6%)\n*Z-Score:* -13.49 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.958528",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0039 (TechWire)",
+        "date": "2024-02-02",
+        "current_value": 88.8889,
+        "baseline_mean": 92.2778,
+        "z_score": -5.32,
+        "pct_change": -3.7,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0039 (TechWire)\n*Date:* 2024-02-02\n*Current:* 88.8889  |  *Baseline:* 92.2778  (-3.7%)\n*Z-Score:* -5.32 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.959904",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0042 (QuickCentral)",
+        "date": "2024-02-02",
+        "current_value": 89.5288,
+        "baseline_mean": 91.9511,
+        "z_score": -3.88,
+        "pct_change": -2.6,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0042 (QuickCentral)\n*Date:* 2024-02-02\n*Current:* 89.5288  |  *Baseline:* 91.9511  (-2.6%)\n*Z-Score:* -3.88 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.960326",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0043 (HealthBase)",
+        "date": "2024-02-02",
+        "current_value": 94.958,
+        "baseline_mean": 91.5969,
+        "z_score": 3.92,
+        "pct_change": 3.7,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0043 (HealthBase)\n*Date:* 2024-02-02\n*Current:* 94.9580  |  *Baseline:* 91.5969  (+3.7%)\n*Z-Score:* 3.92 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.961698",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0046 (TopNow)",
+        "date": "2024-02-02",
+        "current_value": 94.686,
+        "baseline_mean": 91.889,
+        "z_score": 6.98,
+        "pct_change": 3.0,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0046 (TopNow)\n*Date:* 2024-02-02\n*Current:* 94.6860  |  *Baseline:* 91.8890  (+3.0%)\n*Z-Score:* 6.98 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.963438",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0050 (TravelNow)",
+        "date": "2024-02-02",
+        "current_value": 88.7417,
+        "baseline_mean": 91.9941,
+        "z_score": -6.75,
+        "pct_change": -3.5,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0050 (TravelNow)\n*Date:* 2024-02-02\n*Current:* 88.7417  |  *Baseline:* 91.9941  (-3.5%)\n*Z-Score:* -6.75 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.946620",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0012 (QuickCentral)",
+        "date": "2024-02-03",
+        "current_value": 96.9697,
+        "baseline_mean": 92.5125,
+        "z_score": 6.73,
+        "pct_change": 4.8,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0012 (QuickCentral)\n*Date:* 2024-02-03\n*Current:* 96.9697  |  *Baseline:* 92.5125  (+4.8%)\n*Z-Score:* 6.73 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.948819",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0017 (DailyFlash)",
+        "date": "2024-02-03",
+        "current_value": 96.3415,
+        "baseline_mean": 92.3817,
+        "z_score": 9.13,
+        "pct_change": 4.3,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0017 (DailyFlash)\n*Date:* 2024-02-03\n*Current:* 96.3415  |  *Baseline:* 92.3817  (+4.3%)\n*Z-Score:* 9.13 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.950619",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0021 (StreamWire)",
+        "date": "2024-02-03",
+        "current_value": 95.2663,
+        "baseline_mean": 91.7849,
+        "z_score": 5.76,
+        "pct_change": 3.8,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: starter. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0021 (StreamWire)\n*Date:* 2024-02-03\n*Current:* 95.2663  |  *Baseline:* 91.7849  (+3.8%)\n*Z-Score:* 5.76 (critical)\n*Context:* Partner tier: starter. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.951929",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0024 (BestNow)",
+        "date": "2024-02-03",
+        "current_value": 98.7013,
+        "baseline_mean": 91.7413,
+        "z_score": 4.85,
+        "pct_change": 7.6,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0024 (BestNow)\n*Date:* 2024-02-03\n*Current:* 98.7013  |  *Baseline:* 91.7413  (+7.6%)\n*Z-Score:* 4.85 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.953638",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0028 (GameWorld)",
+        "date": "2024-02-03",
+        "current_value": 88.5246,
+        "baseline_mean": 92.2067,
+        "z_score": -4.69,
+        "pct_change": -4.0,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0028 (GameWorld)\n*Date:* 2024-02-03\n*Current:* 88.5246  |  *Baseline:* 92.2067  (-4.0%)\n*Z-Score:* -4.69 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.954041",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0029 (FreshZone)",
+        "date": "2024-02-03",
+        "current_value": 85.9375,
+        "baseline_mean": 91.6665,
+        "z_score": -4.44,
+        "pct_change": -6.2,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0029 (FreshZone)\n*Date:* 2024-02-03\n*Current:* 85.9375  |  *Baseline:* 91.6665  (-6.2%)\n*Z-Score:* -4.44 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.958977",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0040 (BestPulse)",
+        "date": "2024-02-03",
+        "current_value": 89.2857,
+        "baseline_mean": 92.0488,
+        "z_score": -4.72,
+        "pct_change": -3.0,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0040 (BestPulse)\n*Date:* 2024-02-03\n*Current:* 89.2857  |  *Baseline:* 92.0488  (-3.0%)\n*Z-Score:* -4.72 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.961258",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0045 (HealthCentral)",
+        "date": "2024-02-03",
+        "current_value": 94.5205,
+        "baseline_mean": 92.2142,
+        "z_score": 4.57,
+        "pct_change": 2.5,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0045 (HealthCentral)\n*Date:* 2024-02-03\n*Current:* 94.5205  |  *Baseline:* 92.2142  (+2.5%)\n*Z-Score:* 4.57 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.941896",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0002 (TechWire)",
+        "date": "2024-02-04",
+        "current_value": 85.4651,
+        "baseline_mean": 92.0075,
+        "z_score": -5.0,
+        "pct_change": -7.1,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: starter. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0002 (TechWire)\n*Date:* 2024-02-04\n*Current:* 85.4651  |  *Baseline:* 92.0075  (-7.1%)\n*Z-Score:* -5.00 (critical)\n*Context:* Partner tier: starter. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.944828",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0008 (FinanceFeed)",
+        "date": "2024-02-04",
+        "current_value": 85.0877,
+        "baseline_mean": 91.5906,
+        "z_score": -4.84,
+        "pct_change": -7.1,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0008 (FinanceFeed)\n*Date:* 2024-02-04\n*Current:* 85.0877  |  *Baseline:* 91.5906  (-7.1%)\n*Z-Score:* -4.84 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.961272",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0045 (HealthCentral)",
+        "date": "2024-02-05",
+        "current_value": 96.4286,
+        "baseline_mean": 92.4324,
+        "z_score": 4.83,
+        "pct_change": 4.3,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0045 (HealthCentral)\n*Date:* 2024-02-05\n*Current:* 96.4286  |  *Baseline:* 92.4324  (+4.3%)\n*Z-Score:* 4.83 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.966133",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "promotional",
+        "date": "2024-02-05",
+        "current_value": 3.2757,
+        "baseline_mean": 4.698,
+        "z_score": -3.76,
+        "pct_change": -30.3,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":red_circle: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* promotional\n*Date:* 2024-02-05\n*Current:* 3.2757  |  *Baseline:* 4.6980  (-30.3%)\n*Z-Score:* -3.76 (critical)\n*Context:* CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.960823",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0044 (BestLink)",
+        "date": "2024-02-06",
+        "current_value": 95.8065,
+        "baseline_mean": 91.2589,
+        "z_score": 4.79,
+        "pct_change": 5.0,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0044 (BestLink)\n*Date:* 2024-02-06\n*Current:* 95.8065  |  *Baseline:* 91.2589  (+5.0%)\n*Z-Score:* 4.79 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.963464",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0050 (TravelNow)",
+        "date": "2024-02-06",
+        "current_value": 85.5072,
+        "baseline_mean": 91.6371,
+        "z_score": -4.53,
+        "pct_change": -6.7,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0050 (TravelNow)\n*Date:* 2024-02-06\n*Current:* 85.5072  |  *Baseline:* 91.6371  (-6.7%)\n*Z-Score:* -4.53 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.952312",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0025 (NewsCentral)",
+        "date": "2024-02-07",
+        "current_value": 97.5,
+        "baseline_mean": 91.7734,
+        "z_score": 6.67,
+        "pct_change": 6.2,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0025 (NewsCentral)\n*Date:* 2024-02-07\n*Current:* 97.5000  |  *Baseline:* 91.7734  (+6.2%)\n*Z-Score:* 6.67 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.953209",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0027 (DailyHub)",
+        "date": "2024-02-07",
+        "current_value": 86.1789,
+        "baseline_mean": 91.8257,
+        "z_score": -5.3,
+        "pct_change": -6.1,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0027 (DailyHub)\n*Date:* 2024-02-07\n*Current:* 86.1789  |  *Baseline:* 91.8257  (-6.1%)\n*Z-Score:* -5.30 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.947475",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0014 (DailyPost)",
+        "date": "2024-02-08",
+        "current_value": 96.1538,
+        "baseline_mean": 91.6866,
+        "z_score": 3.88,
+        "pct_change": 4.9,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0014 (DailyPost)\n*Date:* 2024-02-08\n*Current:* 96.1538  |  *Baseline:* 91.6866  (+4.9%)\n*Z-Score:* 3.88 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.958139",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0038 (StreamCentral)",
+        "date": "2024-02-09",
+        "current_value": 87.037,
+        "baseline_mean": 92.9136,
+        "z_score": -4.34,
+        "pct_change": -6.3,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0038 (StreamCentral)\n*Date:* 2024-02-09\n*Current:* 87.0370  |  *Baseline:* 92.9136  (-6.3%)\n*Z-Score:* -4.34 (critical)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.945312",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0009 (CoreCentral)",
+        "date": "2024-02-11",
+        "current_value": 83.3333,
+        "baseline_mean": 92.2045,
+        "z_score": -6.57,
+        "pct_change": -9.6,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0009 (CoreCentral)\n*Date:* 2024-02-11\n*Current:* 83.3333  |  *Baseline:* 92.2045  (-9.6%)\n*Z-Score:* -6.57 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.959447",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0041 (EdgePulse)",
+        "date": "2024-02-11",
+        "current_value": 83.6066,
+        "baseline_mean": 91.701,
+        "z_score": -5.75,
+        "pct_change": -8.8,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0041 (EdgePulse)\n*Date:* 2024-02-11\n*Current:* 83.6066  |  *Baseline:* 91.7010  (-8.8%)\n*Z-Score:* -5.75 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.956832",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0035 (ShopNow)",
+        "date": "2024-02-13",
+        "current_value": 84.6847,
+        "baseline_mean": 92.5884,
+        "z_score": -4.7,
+        "pct_change": -8.5,
+        "direction": "below",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0035 (ShopNow)\n*Date:* 2024-02-13\n*Current:* 84.6847  |  *Baseline:* 92.5884  (-8.5%)\n*Z-Score:* -4.70 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.962640",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0048 (TechHub)",
+        "date": "2024-02-14",
+        "current_value": 100.0,
+        "baseline_mean": 92.0372,
+        "z_score": 4.19,
+        "pct_change": 8.7,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":red_circle: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0048 (TechHub)\n*Date:* 2024-02-14\n*Current:* 100.0000  |  *Baseline:* 92.0372  (+8.7%)\n*Z-Score:* 4.19 (critical)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":red_circle:",
+      "ts": "2026-02-18T05:08:07.975178",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-03-08",
+        "current_value": 272.0,
+        "baseline_mean": 230.0714,
+        "z_score": 4.63,
+        "pct_change": 18.2,
+        "direction": "above",
+        "severity": "critical"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":red_circle: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2024-03-08\n*Current:* 272.0000  |  *Baseline:* 230.0714  (+18.2%)\n*Z-Score:* 4.63 (critical)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940069",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-01-29",
+        "current_value": 90.9043,
+        "baseline_mean": 92.0049,
+        "z_score": -3.06,
+        "pct_change": -1.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-01-29\n*Current:* 90.9043  |  *Baseline:* 92.0049  (-1.2%)\n*Z-Score:* -3.06 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.965495",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "onboarding",
+        "date": "2023-02-09",
+        "current_value": 5.2469,
+        "baseline_mean": 4.3636,
+        "z_score": 2.64,
+        "pct_change": 20.2,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'onboarding' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* onboarding\n*Date:* 2023-02-09\n*Current:* 5.2469  |  *Baseline:* 4.3636  (+20.2%)\n*Z-Score:* 2.64 (warning)\n*Context:* CTR anomaly for 'onboarding' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.970749",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-02-12",
+        "current_value": 0.0,
+        "baseline_mean": 4.699,
+        "z_score": -3.66,
+        "pct_change": -100.0,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Largest contributor: PS-0023 (CoreZone) with RPN=0.0000.",
+      "text": ":warning: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-02-12\n*Current:* 0.0000  |  *Baseline:* 4.6990  (-100.0%)\n*Z-Score:* -3.66 (warning)\n*Context:* Largest contributor: PS-0023 (CoreZone) with RPN=0.0000."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.966099",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "promotional",
+        "date": "2023-02-21",
+        "current_value": 5.2708,
+        "baseline_mean": 4.3929,
+        "z_score": 2.88,
+        "pct_change": 20.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* promotional\n*Date:* 2023-02-21\n*Current:* 5.2708  |  *Baseline:* 4.3929  (+20.0%)\n*Z-Score:* 2.88 (warning)\n*Context:* CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975052",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-02-27",
+        "current_value": 116.0,
+        "baseline_mean": 94.0714,
+        "z_score": 2.84,
+        "pct_change": 23.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-02-27\n*Current:* 116.0000  |  *Baseline:* 94.0714  (+23.3%)\n*Z-Score:* 2.84 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975064",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-03-08",
+        "current_value": 127.0,
+        "baseline_mean": 102.1429,
+        "z_score": 2.93,
+        "pct_change": 24.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-03-08\n*Current:* 127.0000  |  *Baseline:* 102.1429  (+24.3%)\n*Z-Score:* 2.93 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940098",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-03-29",
+        "current_value": 91.232,
+        "baseline_mean": 91.9089,
+        "z_score": -2.58,
+        "pct_change": -0.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-03-29\n*Current:* 91.2320  |  *Baseline:* 91.9089  (-0.7%)\n*Z-Score:* -2.58 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.964936",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "daily_digest",
+        "date": "2023-03-30",
+        "current_value": 5.517,
+        "baseline_mean": 4.4555,
+        "z_score": 3.13,
+        "pct_change": 23.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* daily_digest\n*Date:* 2023-03-30\n*Current:* 5.5170  |  *Baseline:* 4.4555  (+23.8%)\n*Z-Score:* 3.13 (warning)\n*Context:* CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940110",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-04-05",
+        "current_value": 90.6977,
+        "baseline_mean": 91.8439,
+        "z_score": -3.43,
+        "pct_change": -1.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-04-05\n*Current:* 90.6977  |  *Baseline:* 91.8439  (-1.2%)\n*Z-Score:* -3.43 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975073",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-04-14",
+        "current_value": 144.0,
+        "baseline_mean": 126.7857,
+        "z_score": 2.73,
+        "pct_change": 13.6,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-04-14\n*Current:* 144.0000  |  *Baseline:* 126.7857  (+13.6%)\n*Z-Score:* 2.73 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975081",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-04-16",
+        "current_value": 153.0,
+        "baseline_mean": 128.4286,
+        "z_score": 3.22,
+        "pct_change": 19.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-04-16\n*Current:* 153.0000  |  *Baseline:* 128.4286  (+19.1%)\n*Z-Score:* 3.22 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.959878",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0042 (QuickCentral)",
+        "date": "2023-04-17",
+        "current_value": 91.3257,
+        "baseline_mean": 92.3085,
+        "z_score": -3.14,
+        "pct_change": -1.1,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0042 (QuickCentral)\n*Date:* 2023-04-17\n*Current:* 91.3257  |  *Baseline:* 92.3085  (-1.1%)\n*Z-Score:* -3.14 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940120",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-05-11",
+        "current_value": 92.7733,
+        "baseline_mean": 91.8604,
+        "z_score": 2.69,
+        "pct_change": 1.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2023-05-11\n*Current:* 92.7733  |  *Baseline:* 91.8604  (+1.0%)\n*Z-Score:* 2.69 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975089",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-05-12",
+        "current_value": 156.0,
+        "baseline_mean": 133.0,
+        "z_score": 3.17,
+        "pct_change": 17.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-05-12\n*Current:* 156.0000  |  *Baseline:* 133.0000  (+17.3%)\n*Z-Score:* 3.17 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975097",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-05-14",
+        "current_value": 168.0,
+        "baseline_mean": 136.4286,
+        "z_score": 3.25,
+        "pct_change": 23.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-05-14\n*Current:* 168.0000  |  *Baseline:* 136.4286  (+23.1%)\n*Z-Score:* 3.25 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.960785",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0044 (BestLink)",
+        "date": "2023-05-23",
+        "current_value": 91.0412,
+        "baseline_mean": 92.0767,
+        "z_score": -2.55,
+        "pct_change": -1.1,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0044 (BestLink)\n*Date:* 2023-05-23\n*Current:* 91.0412  |  *Baseline:* 92.0767  (-1.1%)\n*Z-Score:* -2.55 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.967254",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "transactional",
+        "date": "2023-06-14",
+        "current_value": 5.3036,
+        "baseline_mean": 4.5045,
+        "z_score": 2.85,
+        "pct_change": 17.7,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* transactional\n*Date:* 2023-06-14\n*Current:* 5.3036  |  *Baseline:* 4.5045  (+17.7%)\n*Z-Score:* 2.85 (warning)\n*Context:* CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.958963",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0040 (BestPulse)",
+        "date": "2023-06-24",
+        "current_value": 93.0783,
+        "baseline_mean": 91.9178,
+        "z_score": 3.69,
+        "pct_change": 1.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0040 (BestPulse)\n*Date:* 2023-06-24\n*Current:* 93.0783  |  *Baseline:* 91.9178  (+1.3%)\n*Z-Score:* 3.69 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975109",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-07-13",
+        "current_value": 186.0,
+        "baseline_mean": 164.5714,
+        "z_score": 2.67,
+        "pct_change": 13.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-07-13\n*Current:* 186.0000  |  *Baseline:* 164.5714  (+13.0%)\n*Z-Score:* 2.67 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975119",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-07-15",
+        "current_value": 190.0,
+        "baseline_mean": 168.7857,
+        "z_score": 2.8,
+        "pct_change": 12.6,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-07-15\n*Current:* 190.0000  |  *Baseline:* 168.7857  (+12.6%)\n*Z-Score:* 2.80 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975127",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-07-17",
+        "current_value": 135.0,
+        "baseline_mean": 170.1429,
+        "z_score": -3.71,
+        "pct_change": -20.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_down:\n*overall:* all\n*Date:* 2023-07-17\n*Current:* 135.0000  |  *Baseline:* 170.1429  (-20.7%)\n*Z-Score:* -3.71 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.966681",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "re_engagement",
+        "date": "2023-07-18",
+        "current_value": 5.3198,
+        "baseline_mean": 4.2193,
+        "z_score": 3.34,
+        "pct_change": 26.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 're_engagement' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* re_engagement\n*Date:* 2023-07-18\n*Current:* 5.3198  |  *Baseline:* 4.2193  (+26.1%)\n*Z-Score:* 3.34 (warning)\n*Context:* CTR anomaly for 're_engagement' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940138",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-07-31",
+        "current_value": 91.1765,
+        "baseline_mean": 92.1567,
+        "z_score": -2.82,
+        "pct_change": -1.1,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-07-31\n*Current:* 91.1765  |  *Baseline:* 92.1567  (-1.1%)\n*Z-Score:* -2.82 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.945260",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0009 (CoreCentral)",
+        "date": "2023-07-31",
+        "current_value": 91.1765,
+        "baseline_mean": 91.9473,
+        "z_score": -3.2,
+        "pct_change": -0.8,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0009 (CoreCentral)\n*Date:* 2023-07-31\n*Current:* 91.1765  |  *Baseline:* 91.9473  (-0.8%)\n*Z-Score:* -3.20 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.943868",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0006 (QuickFlash)",
+        "date": "2023-08-28",
+        "current_value": 92.7646,
+        "baseline_mean": 91.8474,
+        "z_score": 3.46,
+        "pct_change": 1.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0006 (QuickFlash)\n*Date:* 2023-08-28\n*Current:* 92.7646  |  *Baseline:* 91.8474  (+1.0%)\n*Z-Score:* 3.46 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.966109",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "promotional",
+        "date": "2023-09-20",
+        "current_value": 3.8364,
+        "baseline_mean": 4.5473,
+        "z_score": -2.52,
+        "pct_change": -15.6,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* promotional\n*Date:* 2023-09-20\n*Current:* 3.8364  |  *Baseline:* 4.5473  (-15.6%)\n*Z-Score:* -2.52 (warning)\n*Context:* CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.964946",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "daily_digest",
+        "date": "2023-09-24",
+        "current_value": 3.6687,
+        "baseline_mean": 4.6352,
+        "z_score": -2.57,
+        "pct_change": -20.9,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* daily_digest\n*Date:* 2023-09-24\n*Current:* 3.6687  |  *Baseline:* 4.6352  (-20.9%)\n*Z-Score:* -2.57 (warning)\n*Context:* CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.952732",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0026 (HealthBase)",
+        "date": "2023-10-12",
+        "current_value": 92.6532,
+        "baseline_mean": 91.9348,
+        "z_score": 2.84,
+        "pct_change": 0.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0026 (HealthBase)\n*Date:* 2023-10-12\n*Current:* 92.6532  |  *Baseline:* 91.9348  (+0.8%)\n*Z-Score:* 2.84 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975135",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-10-22",
+        "current_value": 227.0,
+        "baseline_mean": 193.8571,
+        "z_score": 3.61,
+        "pct_change": 17.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-10-22\n*Current:* 227.0000  |  *Baseline:* 193.8571  (+17.1%)\n*Z-Score:* 3.61 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.966118",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "promotional",
+        "date": "2023-11-01",
+        "current_value": 5.5378,
+        "baseline_mean": 4.4755,
+        "z_score": 3.28,
+        "pct_change": 23.7,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* promotional\n*Date:* 2023-11-01\n*Current:* 5.5378  |  *Baseline:* 4.4755  (+23.7%)\n*Z-Score:* 3.28 (warning)\n*Context:* CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.972048",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-11-09",
+        "current_value": 3.0136,
+        "baseline_mean": 5.4648,
+        "z_score": -2.65,
+        "pct_change": -44.9,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Largest contributor: PS-0046 (TopNow) with RPN=3.0136.",
+      "text": ":warning: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-11-09\n*Current:* 3.0136  |  *Baseline:* 5.4648  (-44.9%)\n*Z-Score:* -2.65 (warning)\n*Context:* Largest contributor: PS-0046 (TopNow) with RPN=3.0136."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.972222",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-11-16",
+        "current_value": 1.682,
+        "baseline_mean": 5.1748,
+        "z_score": -2.98,
+        "pct_change": -67.5,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Largest contributor: PS-0037 (ShopToday) with RPN=1.6820.",
+      "text": ":warning: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-11-16\n*Current:* 1.6820  |  *Baseline:* 5.1748  (-67.5%)\n*Z-Score:* -2.98 (warning)\n*Context:* Largest contributor: PS-0037 (ShopToday) with RPN=1.6820."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975142",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-11-19",
+        "current_value": 235.0,
+        "baseline_mean": 199.4286,
+        "z_score": 2.69,
+        "pct_change": 17.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-11-19\n*Current:* 235.0000  |  *Baseline:* 199.4286  (+17.8%)\n*Z-Score:* 2.69 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975149",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-11-21",
+        "current_value": 236.0,
+        "baseline_mean": 199.8571,
+        "z_score": 2.63,
+        "pct_change": 18.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2023-11-21\n*Current:* 236.0000  |  *Baseline:* 199.8571  (+18.1%)\n*Z-Score:* 2.63 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975156",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-12-08",
+        "current_value": 181.0,
+        "baseline_mean": 214.0,
+        "z_score": -2.86,
+        "pct_change": -15.4,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_down:\n*overall:* all\n*Date:* 2023-12-08\n*Current:* 181.0000  |  *Baseline:* 214.0000  (-15.4%)\n*Z-Score:* -2.86 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940161",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2023-12-15",
+        "current_value": 90.9898,
+        "baseline_mean": 92.1745,
+        "z_score": -3.16,
+        "pct_change": -1.3,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2023-12-15\n*Current:* 90.9898  |  *Baseline:* 92.1745  (-1.3%)\n*Z-Score:* -3.16 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.966125",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "promotional",
+        "date": "2024-01-17",
+        "current_value": 5.425,
+        "baseline_mean": 4.5073,
+        "z_score": 2.68,
+        "pct_change": 20.4,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* promotional\n*Date:* 2024-01-17\n*Current:* 5.4250  |  *Baseline:* 4.5073  (+20.4%)\n*Z-Score:* 2.68 (warning)\n*Context:* CTR anomaly for 'promotional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.951033",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0022 (HealthHub)",
+        "date": "2024-01-19",
+        "current_value": 91.2567,
+        "baseline_mean": 92.1831,
+        "z_score": -2.83,
+        "pct_change": -1.0,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0022 (HealthHub)\n*Date:* 2024-01-19\n*Current:* 91.2567  |  *Baseline:* 92.1831  (-1.0%)\n*Z-Score:* -2.83 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.942390",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0003 (BestCentral)",
+        "date": "2024-02-01",
+        "current_value": 93.9597,
+        "baseline_mean": 91.8469,
+        "z_score": 2.87,
+        "pct_change": 2.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0003 (BestCentral)\n*Date:* 2024-02-01\n*Current:* 93.9597  |  *Baseline:* 91.8469  (+2.3%)\n*Z-Score:* 2.87 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.945275",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0009 (CoreCentral)",
+        "date": "2024-02-01",
+        "current_value": 92.7835,
+        "baseline_mean": 91.8188,
+        "z_score": 2.53,
+        "pct_change": 1.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0009 (CoreCentral)\n*Date:* 2024-02-01\n*Current:* 92.7835  |  *Baseline:* 91.8188  (+1.1%)\n*Z-Score:* 2.53 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.953183",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0027 (DailyHub)",
+        "date": "2024-02-01",
+        "current_value": 90.678,
+        "baseline_mean": 92.2141,
+        "z_score": -2.58,
+        "pct_change": -1.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0027 (DailyHub)\n*Date:* 2024-02-01\n*Current:* 90.6780  |  *Baseline:* 92.2141  (-1.7%)\n*Z-Score:* -2.58 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.953624",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0028 (GameWorld)",
+        "date": "2024-02-01",
+        "current_value": 90.7407,
+        "baseline_mean": 92.2832,
+        "z_score": -2.76,
+        "pct_change": -1.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0028 (GameWorld)\n*Date:* 2024-02-01\n*Current:* 90.7407  |  *Baseline:* 92.2832  (-1.7%)\n*Z-Score:* -2.76 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.956792",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0035 (ShopNow)",
+        "date": "2024-02-01",
+        "current_value": 90.0901,
+        "baseline_mean": 92.0341,
+        "z_score": -3.55,
+        "pct_change": -2.1,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0035 (ShopNow)\n*Date:* 2024-02-01\n*Current:* 90.0901  |  *Baseline:* 92.0341  (-2.1%)\n*Z-Score:* -3.55 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.958094",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0038 (StreamCentral)",
+        "date": "2024-02-01",
+        "current_value": 93.8776,
+        "baseline_mean": 92.0192,
+        "z_score": 2.99,
+        "pct_change": 2.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0038 (StreamCentral)\n*Date:* 2024-02-01\n*Current:* 93.8776  |  *Baseline:* 92.0192  (+2.0%)\n*Z-Score:* 2.99 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.959421",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0041 (EdgePulse)",
+        "date": "2024-02-01",
+        "current_value": 89.8438,
+        "baseline_mean": 91.7855,
+        "z_score": -3.5,
+        "pct_change": -2.1,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0041 (EdgePulse)\n*Date:* 2024-02-01\n*Current:* 89.8438  |  *Baseline:* 91.7855  (-2.1%)\n*Z-Score:* -3.50 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.962150",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0047 (CoreNow)",
+        "date": "2024-02-01",
+        "current_value": 90.5,
+        "baseline_mean": 92.1953,
+        "z_score": -2.99,
+        "pct_change": -1.8,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0047 (CoreNow)\n*Date:* 2024-02-01\n*Current:* 90.5000  |  *Baseline:* 92.1953  (-1.8%)\n*Z-Score:* -2.99 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.953197",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0027 (DailyHub)",
+        "date": "2024-02-02",
+        "current_value": 90.0901,
+        "baseline_mean": 92.0434,
+        "z_score": -2.58,
+        "pct_change": -2.1,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0027 (DailyHub)\n*Date:* 2024-02-02\n*Current:* 90.0901  |  *Baseline:* 92.0434  (-2.1%)\n*Z-Score:* -2.58 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.958113",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0038 (StreamCentral)",
+        "date": "2024-02-02",
+        "current_value": 94.3038,
+        "baseline_mean": 92.2051,
+        "z_score": 2.53,
+        "pct_change": 2.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0038 (StreamCentral)\n*Date:* 2024-02-02\n*Current:* 94.3038  |  *Baseline:* 92.2051  (+2.3%)\n*Z-Score:* 2.53 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.967262",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "transactional",
+        "date": "2024-02-02",
+        "current_value": 5.1546,
+        "baseline_mean": 4.437,
+        "z_score": 3.32,
+        "pct_change": 16.2,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* transactional\n*Date:* 2024-02-02\n*Current:* 5.1546  |  *Baseline:* 4.4370  (+16.2%)\n*Z-Score:* 3.32 (warning)\n*Context:* CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.942405",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0003 (BestCentral)",
+        "date": "2024-02-03",
+        "current_value": 88.6364,
+        "baseline_mean": 92.3029,
+        "z_score": -3.46,
+        "pct_change": -4.0,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0003 (BestCentral)\n*Date:* 2024-02-03\n*Current:* 88.6364  |  *Baseline:* 92.3029  (-4.0%)\n*Z-Score:* -3.46 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.942972",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0004 (FinanceZone)",
+        "date": "2024-02-03",
+        "current_value": 94.2308,
+        "baseline_mean": 92.0415,
+        "z_score": 3.21,
+        "pct_change": 2.4,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0004 (FinanceZone)\n*Date:* 2024-02-03\n*Current:* 94.2308  |  *Baseline:* 92.0415  (+2.4%)\n*Z-Score:* 3.21 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.946199",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0011 (HealthFeed)",
+        "date": "2024-02-03",
+        "current_value": 87.2549,
+        "baseline_mean": 92.4636,
+        "z_score": -3.09,
+        "pct_change": -5.6,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0011 (HealthFeed)\n*Date:* 2024-02-03\n*Current:* 87.2549  |  *Baseline:* 92.4636  (-5.6%)\n*Z-Score:* -3.09 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.947923",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0015 (SmartWire)",
+        "date": "2024-02-03",
+        "current_value": 93.3824,
+        "baseline_mean": 92.0277,
+        "z_score": 2.6,
+        "pct_change": 1.5,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0015 (SmartWire)\n*Date:* 2024-02-03\n*Current:* 93.3824  |  *Baseline:* 92.0277  (+1.5%)\n*Z-Score:* 2.60 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.949711",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0019 (CoreZone)",
+        "date": "2024-02-03",
+        "current_value": 97.1831,
+        "baseline_mean": 91.5883,
+        "z_score": 3.5,
+        "pct_change": 6.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0019 (CoreZone)\n*Date:* 2024-02-03\n*Current:* 97.1831  |  *Baseline:* 91.5883  (+6.1%)\n*Z-Score:* 3.50 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.951063",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0022 (HealthHub)",
+        "date": "2024-02-03",
+        "current_value": 96.4789,
+        "baseline_mean": 91.4546,
+        "z_score": 2.61,
+        "pct_change": 5.5,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0022 (HealthHub)\n*Date:* 2024-02-03\n*Current:* 96.4789  |  *Baseline:* 91.4546  (+5.5%)\n*Z-Score:* 2.61 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.955901",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0033 (FinanceCentral)",
+        "date": "2024-02-03",
+        "current_value": 87.8378,
+        "baseline_mean": 92.2597,
+        "z_score": -3.29,
+        "pct_change": -4.8,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0033 (FinanceCentral)\n*Date:* 2024-02-03\n*Current:* 87.8378  |  *Baseline:* 92.2597  (-4.8%)\n*Z-Score:* -3.29 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.961712",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0046 (TopNow)",
+        "date": "2024-02-03",
+        "current_value": 89.7674,
+        "baseline_mean": 92.0888,
+        "z_score": -2.76,
+        "pct_change": -2.5,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0046 (TopNow)\n*Date:* 2024-02-03\n*Current:* 89.7674  |  *Baseline:* 92.0888  (-2.5%)\n*Z-Score:* -2.76 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.962627",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0048 (TechHub)",
+        "date": "2024-02-03",
+        "current_value": 95.1872,
+        "baseline_mean": 91.9864,
+        "z_score": 3.46,
+        "pct_change": 3.5,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0048 (TechHub)\n*Date:* 2024-02-03\n*Current:* 95.1872  |  *Baseline:* 91.9864  (+3.5%)\n*Z-Score:* 3.46 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.942985",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0004 (FinanceZone)",
+        "date": "2024-02-04",
+        "current_value": 89.4737,
+        "baseline_mean": 92.2405,
+        "z_score": -2.99,
+        "pct_change": -3.0,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0004 (FinanceZone)\n*Date:* 2024-02-04\n*Current:* 89.4737  |  *Baseline:* 92.2405  (-3.0%)\n*Z-Score:* -2.99 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.948833",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0017 (DailyFlash)",
+        "date": "2024-02-04",
+        "current_value": 88.8889,
+        "baseline_mean": 92.8217,
+        "z_score": -2.85,
+        "pct_change": -4.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0017 (DailyFlash)\n*Date:* 2024-02-04\n*Current:* 88.8889  |  *Baseline:* 92.8217  (-4.2%)\n*Z-Score:* -2.85 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.954914",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0031 (SportsBase)",
+        "date": "2024-02-04",
+        "current_value": 89.1304,
+        "baseline_mean": 93.2655,
+        "z_score": -3.0,
+        "pct_change": -4.4,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0031 (SportsBase)\n*Date:* 2024-02-04\n*Current:* 89.1304  |  *Baseline:* 93.2655  (-4.4%)\n*Z-Score:* -3.00 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.957257",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0036 (PeakLink)",
+        "date": "2024-02-04",
+        "current_value": 94.1176,
+        "baseline_mean": 91.5648,
+        "z_score": 2.58,
+        "pct_change": 2.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0036 (PeakLink)\n*Date:* 2024-02-04\n*Current:* 94.1176  |  *Baseline:* 91.5648  (+2.8%)\n*Z-Score:* 2.58 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.958542",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0039 (TechWire)",
+        "date": "2024-02-04",
+        "current_value": 87.037,
+        "baseline_mean": 92.0222,
+        "z_score": -3.13,
+        "pct_change": -5.4,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0039 (TechWire)\n*Date:* 2024-02-04\n*Current:* 87.0370  |  *Baseline:* 92.0222  (-5.4%)\n*Z-Score:* -3.13 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.959434",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0041 (EdgePulse)",
+        "date": "2024-02-04",
+        "current_value": 94.2857,
+        "baseline_mean": 91.5064,
+        "z_score": 3.26,
+        "pct_change": 3.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0041 (EdgePulse)\n*Date:* 2024-02-04\n*Current:* 94.2857  |  *Baseline:* 91.5064  (+3.0%)\n*Z-Score:* 3.26 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.960799",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0044 (BestLink)",
+        "date": "2024-02-04",
+        "current_value": 90.1141,
+        "baseline_mean": 91.5721,
+        "z_score": -2.54,
+        "pct_change": -1.6,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0044 (BestLink)\n*Date:* 2024-02-04\n*Current:* 90.1141  |  *Baseline:* 91.5721  (-1.6%)\n*Z-Score:* -2.54 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.962165",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0047 (CoreNow)",
+        "date": "2024-02-04",
+        "current_value": 89.1192,
+        "baseline_mean": 91.8989,
+        "z_score": -3.5,
+        "pct_change": -3.0,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0047 (CoreNow)\n*Date:* 2024-02-04\n*Current:* 89.1192  |  *Baseline:* 91.8989  (-3.0%)\n*Z-Score:* -3.50 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.964953",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "daily_digest",
+        "date": "2024-02-04",
+        "current_value": 3.7068,
+        "baseline_mean": 4.5007,
+        "z_score": -2.9,
+        "pct_change": -17.6,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* daily_digest\n*Date:* 2024-02-04\n*Current:* 3.7068  |  *Baseline:* 4.5007  (-17.6%)\n*Z-Score:* -2.90 (warning)\n*Context:* CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.942997",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0004 (FinanceZone)",
+        "date": "2024-02-05",
+        "current_value": 95.3947,
+        "baseline_mean": 92.0099,
+        "z_score": 2.85,
+        "pct_change": 3.7,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0004 (FinanceZone)\n*Date:* 2024-02-05\n*Current:* 95.3947  |  *Baseline:* 92.0099  (+3.7%)\n*Z-Score:* 2.85 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.956806",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0035 (ShopNow)",
+        "date": "2024-02-05",
+        "current_value": 94.7917,
+        "baseline_mean": 91.7599,
+        "z_score": 3.56,
+        "pct_change": 3.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0035 (ShopNow)\n*Date:* 2024-02-05\n*Current:* 94.7917  |  *Baseline:* 91.7599  (+3.3%)\n*Z-Score:* 3.56 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.958990",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0040 (BestPulse)",
+        "date": "2024-02-05",
+        "current_value": 95.3333,
+        "baseline_mean": 91.8984,
+        "z_score": 3.52,
+        "pct_change": 3.7,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0040 (BestPulse)\n*Date:* 2024-02-05\n*Current:* 95.3333  |  *Baseline:* 91.8984  (+3.7%)\n*Z-Score:* 3.52 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.960811",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0044 (BestLink)",
+        "date": "2024-02-05",
+        "current_value": 88.9706,
+        "baseline_mean": 91.4676,
+        "z_score": -3.6,
+        "pct_change": -2.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0044 (BestLink)\n*Date:* 2024-02-05\n*Current:* 88.9706  |  *Baseline:* 91.4676  (-2.7%)\n*Z-Score:* -3.60 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.963452",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0050 (TravelNow)",
+        "date": "2024-02-05",
+        "current_value": 88.9764,
+        "baseline_mean": 91.8589,
+        "z_score": -2.53,
+        "pct_change": -3.1,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0050 (TravelNow)\n*Date:* 2024-02-05\n*Current:* 88.9764  |  *Baseline:* 91.8589  (-3.1%)\n*Z-Score:* -2.53 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.964305",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "breaking_news",
+        "date": "2024-02-05",
+        "current_value": 3.485,
+        "baseline_mean": 4.4843,
+        "z_score": -3.45,
+        "pct_change": -22.3,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'breaking_news' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* breaking_news\n*Date:* 2024-02-05\n*Current:* 3.4850  |  *Baseline:* 4.4843  (-22.3%)\n*Z-Score:* -3.45 (warning)\n*Context:* CTR anomaly for 'breaking_news' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.945775",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0010 (TravelFlash)",
+        "date": "2024-02-06",
+        "current_value": 87.7049,
+        "baseline_mean": 91.6959,
+        "z_score": -3.36,
+        "pct_change": -4.4,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0010 (TravelFlash)\n*Date:* 2024-02-06\n*Current:* 87.7049  |  *Baseline:* 91.6959  (-4.4%)\n*Z-Score:* -3.36 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.954467",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0030 (StreamWire)",
+        "date": "2024-02-06",
+        "current_value": 86.3636,
+        "baseline_mean": 93.03,
+        "z_score": -3.73,
+        "pct_change": -7.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0030 (StreamWire)\n*Date:* 2024-02-06\n*Current:* 86.3636  |  *Baseline:* 93.0300  (-7.2%)\n*Z-Score:* -3.73 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.957269",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0036 (PeakLink)",
+        "date": "2024-02-06",
+        "current_value": 95.2663,
+        "baseline_mean": 91.5519,
+        "z_score": 2.71,
+        "pct_change": 4.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0036 (PeakLink)\n*Date:* 2024-02-06\n*Current:* 95.2663  |  *Baseline:* 91.5519  (+4.1%)\n*Z-Score:* 2.71 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.962178",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0047 (CoreNow)",
+        "date": "2024-02-06",
+        "current_value": 95.0276,
+        "baseline_mean": 91.5555,
+        "z_score": 3.26,
+        "pct_change": 3.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0047 (CoreNow)\n*Date:* 2024-02-06\n*Current:* 95.0276  |  *Baseline:* 91.5555  (+3.8%)\n*Z-Score:* 3.26 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.945300",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0009 (CoreCentral)",
+        "date": "2024-02-07",
+        "current_value": 94.3925,
+        "baseline_mean": 91.9352,
+        "z_score": 2.97,
+        "pct_change": 2.7,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0009 (CoreCentral)\n*Date:* 2024-02-07\n*Current:* 94.3925  |  *Baseline:* 91.9352  (+2.7%)\n*Z-Score:* 2.97 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.947053",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0013 (BestFlash)",
+        "date": "2024-02-07",
+        "current_value": 96.5517,
+        "baseline_mean": 91.9976,
+        "z_score": 3.51,
+        "pct_change": 5.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0013 (BestFlash)\n*Date:* 2024-02-07\n*Current:* 96.5517  |  *Baseline:* 91.9976  (+5.0%)\n*Z-Score:* 3.51 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.951518",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0023 (CoreZone)",
+        "date": "2024-02-07",
+        "current_value": 86.25,
+        "baseline_mean": 92.4933,
+        "z_score": -3.41,
+        "pct_change": -6.8,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0023 (CoreZone)\n*Date:* 2024-02-07\n*Current:* 86.2500  |  *Baseline:* 92.4933  (-6.8%)\n*Z-Score:* -3.41 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.956819",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0035 (ShopNow)",
+        "date": "2024-02-07",
+        "current_value": 96.0396,
+        "baseline_mean": 92.1875,
+        "z_score": 3.02,
+        "pct_change": 4.2,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0035 (ShopNow)\n*Date:* 2024-02-07\n*Current:* 96.0396  |  *Baseline:* 92.1875  (+4.2%)\n*Z-Score:* 3.02 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.958126",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0038 (StreamCentral)",
+        "date": "2024-02-08",
+        "current_value": 96.0784,
+        "baseline_mean": 92.6012,
+        "z_score": 3.37,
+        "pct_change": 3.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0038 (StreamCentral)\n*Date:* 2024-02-08\n*Current:* 96.0784  |  *Baseline:* 92.6012  (+3.8%)\n*Z-Score:* 3.37 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.962190",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0047 (CoreNow)",
+        "date": "2024-02-08",
+        "current_value": 86.6972,
+        "baseline_mean": 91.7659,
+        "z_score": -3.52,
+        "pct_change": -5.5,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0047 (CoreNow)\n*Date:* 2024-02-08\n*Current:* 86.6972  |  *Baseline:* 91.7659  (-5.5%)\n*Z-Score:* -3.52 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.967270",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "transactional",
+        "date": "2024-02-08",
+        "current_value": 5.5731,
+        "baseline_mean": 4.417,
+        "z_score": 3.32,
+        "pct_change": 26.2,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* transactional\n*Date:* 2024-02-08\n*Current:* 5.5731  |  *Baseline:* 4.4170  (+26.2%)\n*Z-Score:* 3.32 (warning)\n*Context:* CTR anomaly for 'transactional' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.941347",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0001 (NewsWire)",
+        "date": "2024-02-09",
+        "current_value": 97.0149,
+        "baseline_mean": 92.439,
+        "z_score": 2.58,
+        "pct_change": 5.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0001 (NewsWire)\n*Date:* 2024-02-09\n*Current:* 97.0149  |  *Baseline:* 92.4390  (+5.0%)\n*Z-Score:* 2.58 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.944362",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0007 (NewsWorld)",
+        "date": "2024-02-09",
+        "current_value": 87.6033,
+        "baseline_mean": 91.9435,
+        "z_score": -3.12,
+        "pct_change": -4.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0007 (NewsWorld)\n*Date:* 2024-02-09\n*Current:* 87.6033  |  *Baseline:* 91.9435  (-4.7%)\n*Z-Score:* -3.12 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.954926",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0031 (SportsBase)",
+        "date": "2024-02-09",
+        "current_value": 87.6404,
+        "baseline_mean": 92.886,
+        "z_score": -2.73,
+        "pct_change": -5.6,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0031 (SportsBase)\n*Date:* 2024-02-09\n*Current:* 87.6404  |  *Baseline:* 92.8860  (-5.6%)\n*Z-Score:* -2.73 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.947488",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0014 (DailyPost)",
+        "date": "2024-02-10",
+        "current_value": 96.9697,
+        "baseline_mean": 92.1069,
+        "z_score": 2.98,
+        "pct_change": 5.3,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0014 (DailyPost)\n*Date:* 2024-02-10\n*Current:* 96.9697  |  *Baseline:* 92.1069  (+5.3%)\n*Z-Score:* 2.98 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.954939",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0031 (SportsBase)",
+        "date": "2024-02-10",
+        "current_value": 86.2745,
+        "baseline_mean": 92.4825,
+        "z_score": -2.64,
+        "pct_change": -6.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0031 (SportsBase)\n*Date:* 2024-02-10\n*Current:* 86.2745  |  *Baseline:* 92.4825  (-6.7%)\n*Z-Score:* -2.64 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.966688",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "re_engagement",
+        "date": "2024-02-10",
+        "current_value": 5.8223,
+        "baseline_mean": 4.5501,
+        "z_score": 2.76,
+        "pct_change": 28.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 're_engagement' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_up:\n*campaign_type:* re_engagement\n*Date:* 2024-02-10\n*Current:* 5.8223  |  *Baseline:* 4.5501  (+28.0%)\n*Z-Score:* 2.76 (warning)\n*Context:* CTR anomaly for 're_engagement' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940169",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-02-11",
+        "current_value": 91.1288,
+        "baseline_mean": 92.2275,
+        "z_score": -2.87,
+        "pct_change": -1.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2024-02-11\n*Current:* 91.1288  |  *Baseline:* 92.2275  (-1.2%)\n*Z-Score:* -2.87 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.948846",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0017 (DailyFlash)",
+        "date": "2024-02-11",
+        "current_value": 87.2549,
+        "baseline_mean": 92.3313,
+        "z_score": -2.71,
+        "pct_change": -5.5,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0017 (DailyFlash)\n*Date:* 2024-02-11\n*Current:* 87.2549  |  *Baseline:* 92.3313  (-5.5%)\n*Z-Score:* -2.71 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.955413",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0032 (HealthFlash)",
+        "date": "2024-02-11",
+        "current_value": 88.1481,
+        "baseline_mean": 93.0001,
+        "z_score": -3.48,
+        "pct_change": -5.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0032 (HealthFlash)\n*Date:* 2024-02-11\n*Current:* 88.1481  |  *Baseline:* 93.0001  (-5.2%)\n*Z-Score:* -3.48 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.961286",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0045 (HealthCentral)",
+        "date": "2024-02-11",
+        "current_value": 88.8199,
+        "baseline_mean": 92.7855,
+        "z_score": -2.55,
+        "pct_change": -4.3,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0045 (HealthCentral)\n*Date:* 2024-02-11\n*Current:* 88.8199  |  *Baseline:* 92.7855  (-4.3%)\n*Z-Score:* -2.55 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.964961",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "daily_digest",
+        "date": "2024-02-11",
+        "current_value": 3.1746,
+        "baseline_mean": 4.2332,
+        "z_score": -3.16,
+        "pct_change": -25.0,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* daily_digest\n*Date:* 2024-02-11\n*Current:* 3.1746  |  *Baseline:* 4.2332  (-25.0%)\n*Z-Score:* -3.16 (warning)\n*Context:* CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.942418",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0003 (BestCentral)",
+        "date": "2024-02-12",
+        "current_value": 97.3684,
+        "baseline_mean": 92.0256,
+        "z_score": 3.52,
+        "pct_change": 5.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0003 (BestCentral)\n*Date:* 2024-02-12\n*Current:* 97.3684  |  *Baseline:* 92.0256  (+5.8%)\n*Z-Score:* 3.52 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.943436",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0005 (PeakToday)",
+        "date": "2024-02-12",
+        "current_value": 95.0,
+        "baseline_mean": 91.2879,
+        "z_score": 2.68,
+        "pct_change": 4.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_up:\n*partner:* PS-0005 (PeakToday)\n*Date:* 2024-02-12\n*Current:* 95.0000  |  *Baseline:* 91.2879  (+4.1%)\n*Z-Score:* 2.68 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.947938",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0015 (SmartWire)",
+        "date": "2024-02-12",
+        "current_value": 90.1408,
+        "baseline_mean": 92.6104,
+        "z_score": -2.85,
+        "pct_change": -2.7,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: professional. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0015 (SmartWire)\n*Date:* 2024-02-12\n*Current:* 90.1408  |  *Baseline:* 92.6104  (-2.7%)\n*Z-Score:* -2.85 (warning)\n*Context:* Partner tier: professional. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.959459",
+      "anomaly": {
+        "metric": "Delivery Rate (Partner)",
+        "dimension": "partner",
+        "dimension_value": "PS-0041 (EdgePulse)",
+        "date": "2024-02-12",
+        "current_value": 83.9623,
+        "baseline_mean": 91.1318,
+        "z_score": -2.78,
+        "pct_change": -7.9,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Partner tier: enterprise. Investigate subscriber list quality or send frequency changes.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Partner)* :arrow_down:\n*partner:* PS-0041 (EdgePulse)\n*Date:* 2024-02-12\n*Current:* 83.9623  |  *Baseline:* 91.1318  (-7.9%)\n*Z-Score:* -2.78 (warning)\n*Context:* Partner tier: enterprise. Investigate subscriber list quality or send frequency changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.964970",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "daily_digest",
+        "date": "2024-02-12",
+        "current_value": 2.9611,
+        "baseline_mean": 4.1292,
+        "z_score": -2.79,
+        "pct_change": -28.3,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* daily_digest\n*Date:* 2024-02-12\n*Current:* 2.9611  |  *Baseline:* 4.1292  (-28.3%)\n*Z-Score:* -2.79 (warning)\n*Context:* CTR anomaly for 'daily_digest' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975171",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-03-05",
+        "current_value": 251.0,
+        "baseline_mean": 229.2857,
+        "z_score": 2.82,
+        "pct_change": 9.5,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2024-03-05\n*Current:* 251.0000  |  *Baseline:* 229.2857  (+9.5%)\n*Z-Score:* 2.82 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940177",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-03-10",
+        "current_value": 90.8735,
+        "baseline_mean": 91.956,
+        "z_score": -3.0,
+        "pct_change": -1.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2024-03-10\n*Current:* 90.8735  |  *Baseline:* 91.9560  (-1.2%)\n*Z-Score:* -3.00 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.972906",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-03-26",
+        "current_value": 7.6884,
+        "baseline_mean": 4.9039,
+        "z_score": 2.93,
+        "pct_change": 56.8,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Largest contributor: PS-0037 (ShopToday) with RPN=7.6884.",
+      "text": ":warning: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2024-03-26\n*Current:* 7.6884  |  *Baseline:* 4.9039  (+56.8%)\n*Z-Score:* 2.93 (warning)\n*Context:* Largest contributor: PS-0037 (ShopToday) with RPN=7.6884."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975185",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-03-28",
+        "current_value": 270.0,
+        "baseline_mean": 230.5714,
+        "z_score": 3.36,
+        "pct_change": 17.1,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_up:\n*overall:* all\n*Date:* 2024-03-28\n*Current:* 270.0000  |  *Baseline:* 230.5714  (+17.1%)\n*Z-Score:* 3.36 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940185",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-03-31",
+        "current_value": 92.6223,
+        "baseline_mean": 91.9873,
+        "z_score": 2.73,
+        "pct_change": 0.7,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2024-03-31\n*Current:* 92.6223  |  *Baseline:* 91.9873  (+0.7%)\n*Z-Score:* 2.73 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940192",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-04-14",
+        "current_value": 91.0049,
+        "baseline_mean": 92.074,
+        "z_score": -3.6,
+        "pct_change": -1.2,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_down:\n*overall:* all\n*Date:* 2024-04-14\n*Current:* 91.0049  |  *Baseline:* 92.0740  (-1.2%)\n*Z-Score:* -3.60 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940200",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-05-08",
+        "current_value": 92.7216,
+        "baseline_mean": 91.7859,
+        "z_score": 2.72,
+        "pct_change": 1.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2024-05-08\n*Current:* 92.7216  |  *Baseline:* 91.7859  (+1.0%)\n*Z-Score:* 2.72 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.964315",
+      "anomaly": {
+        "metric": "CTR (Campaign Type)",
+        "dimension": "campaign_type",
+        "dimension_value": "breaking_news",
+        "date": "2024-05-13",
+        "current_value": 3.6311,
+        "baseline_mean": 4.3679,
+        "z_score": -3.09,
+        "pct_change": -16.9,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "CTR anomaly for 'breaking_news' campaigns \u2014 review creative or targeting changes.",
+      "text": ":warning: *Anomaly Detected: CTR (Campaign Type)* :arrow_down:\n*campaign_type:* breaking_news\n*Date:* 2024-05-13\n*Current:* 3.6311  |  *Baseline:* 4.3679  (-16.9%)\n*Z-Score:* -3.09 (warning)\n*Context:* CTR anomaly for 'breaking_news' campaigns \u2014 review creative or targeting changes."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.975192",
+      "anomaly": {
+        "metric": "Subscriber Opt-in Rate",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-05-20",
+        "current_value": 210.0,
+        "baseline_mean": 247.0,
+        "z_score": -2.86,
+        "pct_change": -15.0,
+        "direction": "below",
+        "severity": "warning"
+      },
+      "context": "Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns.",
+      "text": ":warning: *Anomaly Detected: Subscriber Opt-in Rate* :arrow_down:\n*overall:* all\n*Date:* 2024-05-20\n*Current:* 210.0000  |  *Baseline:* 247.0000  (-15.0%)\n*Z-Score:* -2.86 (warning)\n*Context:* Daily new subscriber volume anomaly \u2014 check partner onboarding or acquisition campaigns."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.940208",
+      "anomaly": {
+        "metric": "Delivery Rate (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-06-06",
+        "current_value": 92.6436,
+        "baseline_mean": 92.0657,
+        "z_score": 2.66,
+        "pct_change": 0.6,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Overall delivery rate deviation \u2014 check for provider issues or partner-level drops.",
+      "text": ":warning: *Anomaly Detected: Delivery Rate (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2024-06-06\n*Current:* 92.6436  |  *Baseline:* 92.0657  (+0.6%)\n*Z-Score:* 2.66 (warning)\n*Context:* Overall delivery rate deviation \u2014 check for provider issues or partner-level drops."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.973061",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-06-08",
+        "current_value": 7.8397,
+        "baseline_mean": 4.9633,
+        "z_score": 2.57,
+        "pct_change": 58.0,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Largest contributor: PS-0050 (TravelNow) with RPN=7.8398.",
+      "text": ":warning: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2024-06-08\n*Current:* 7.8397  |  *Baseline:* 4.9633  (+58.0%)\n*Z-Score:* 2.57 (warning)\n*Context:* Largest contributor: PS-0050 (TravelNow) with RPN=7.8398."
+    },
+    {
+      "channel": "#data-alerts",
+      "username": "Pushnami Anomaly Bot",
+      "icon_emoji": ":warning:",
+      "ts": "2026-02-18T05:08:07.973216",
+      "anomaly": {
+        "metric": "Revenue per Notification (Overall)",
+        "dimension": "overall",
+        "dimension_value": "all",
+        "date": "2024-06-11",
+        "current_value": 8.3865,
+        "baseline_mean": 5.1247,
+        "z_score": 2.64,
+        "pct_change": 63.6,
+        "direction": "above",
+        "severity": "warning"
+      },
+      "context": "Largest contributor: PS-0036 (PeakLink) with RPN=8.3865.",
+      "text": ":warning: *Anomaly Detected: Revenue per Notification (Overall)* :arrow_up:\n*overall:* all\n*Date:* 2024-06-11\n*Current:* 8.3865  |  *Baseline:* 5.1247  (+63.6%)\n*Z-Score:* 2.64 (warning)\n*Context:* Largest contributor: PS-0036 (PeakLink) with RPN=8.3865."
+    }
+  ]
+}
